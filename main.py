@@ -2,17 +2,16 @@
 """Write the phone battery's last words at 1% to /output/entry.txt.
 
 Stdlib only, no network, deterministic: the line is a literal.
-The battery spends its final percent paying for one Face ID
-attempt, and the owner's panicked face gets declined twice.
-The payment pun carries the verdict: declined like a card,
-twice, with nothing left to retry.
+The battery dies mid-toast holding the owner's best-man speech,
+hands the microphone back, and the owner's improvised toast
+stumbles out as the punchline.
 """
 
 import os
 
 LINE = (
-    "My last percent paid for Face ID. Your panicked face? "
-    "Declined. Twice."
+    "I died mid-toast with your best-man speech. "
+    "Mic's yours: 'uh, love is great, congrats.'"
 )
 
 
