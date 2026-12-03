@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/sensuals/last-words-one-percent-01/rank.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
 [![reward](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/sensuals/last-words-one-percent-01/reward.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
 
-A Python program that writes a phone battery's last words at 1% to /output/entry.txt: "I'd say goodbye properly, but your 1% popup is covering my face. Tap dismiss and I'll—"
+A Python program that writes a phone battery's last words at 1% to /output/entry.txt: "My last percent paid for Face ID. Your panicked face? Declined. Twice."
 
 ## Run it
 

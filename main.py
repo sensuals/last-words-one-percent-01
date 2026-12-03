@@ -2,17 +2,17 @@
 """Write the phone battery's last words at 1% to /output/entry.txt.
 
 Stdlib only, no network, deterministic: the line is a literal.
-The battery wants a proper goodbye, but the phone's own 1%
-low-battery popup is covering its face. It asks the owner to
-tap dismiss so it can finish, and dies mid-sentence instead.
-The death happens inside the line itself: the popup wins.
+The battery spends its final percent paying for one Face ID
+attempt, and the owner's panicked face gets declined twice.
+The payment pun carries the verdict: declined like a card,
+twice, with nothing left to retry.
 """
 
 import os
 
 LINE = (
-    "I'd say goodbye properly, but your 1% popup is covering "
-    "my face. Tap dismiss and I'll\u2014"
+    "My last percent paid for Face ID. Your panicked face? "
+    "Declined. Twice."
 )
 
 
