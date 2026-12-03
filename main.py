@@ -16,7 +16,17 @@ LINE = (
 )
 
 
+def check_gate(text: str) -> None:
+    """Fail loudly rather than write an entry the gate would reject."""
+    if not 1 <= len(text) <= 200:
+        raise ValueError(f"entry must be 1-200 characters, got {len(text)}")
+    if not text.strip():
+        raise ValueError("entry must not be only whitespace")
+    text.encode("utf-8")  # raises if the line is not encodable
+
+
 def main() -> None:
+    check_gate(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
